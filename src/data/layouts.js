@@ -1,0 +1,51 @@
+export const layouts = [
+  {
+    k: 'chatbot',
+    name: 'Chatbot Widget',
+    desc: 'Floating, dismissible bubble. Lowest surface area, highest availability.',
+    tags: ['Support', 'FAQs', 'Low stakes'],
+    when: 'AI is supplementary, not integral.',
+  },
+  {
+    k: 'inline',
+    name: 'Inline Overlays',
+    desc: 'AI surfaces contextually on selected content — like smart autocomplete.',
+    tags: ['Edits', 'Rephrasing', 'Code hints'],
+    when: 'AI operates on content the user is already engaging with.',
+  },
+  {
+    k: 'canvas',
+    name: 'Infinite Canvas',
+    desc: 'AI participates on an open spatial surface. Nodes, generation, rearrangement.',
+    tags: ['Brainstorming', 'Diagramming', 'Creative'],
+    when: "Output structure isn't predetermined.",
+  },
+  {
+    k: 'center',
+    name: 'Center Stage',
+    desc: 'AI takes the full screen. User drives via prompts.',
+    tags: ['Research', 'Writing', 'Ideation'],
+    when: 'The AI interaction IS the primary task.',
+  },
+  {
+    k: 'side',
+    name: 'Side Panel',
+    desc: 'AI sits alongside the workspace — persistent but non-blocking.',
+    tags: ['Co-creation', 'Code review', 'Docs'],
+    when: 'Users read AI output and apply it simultaneously.',
+  },
+  {
+    k: 'grid',
+    name: 'Smart Grid',
+    desc: 'Each cell is a mini AI agent. Structured data, batch ops.',
+    tags: ['Data synthesis', 'Research', 'Batch'],
+    when: 'Tasks are structured and repetitive.',
+  },
+  {
+    k: 'ambient',
+    name: 'Ambient AI',
+    desc: 'Invisible until high-confidence. Ghost text, predictive, proactive.',
+    tags: ['Ghost text', 'Autocomplete', 'Predictive'],
+    when: 'AI can confidently predict intent.',
+  },
+];
