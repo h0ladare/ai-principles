@@ -29,13 +29,13 @@ body {
 .site {
   background: var(--bg);
   min-height: 100vh;
-  overflow-x: hidden;
 }
 
 /* Hero */
 .hero {
-  padding: 72px 40px 56px;
-  border-bottom: 1px solid var(--border);
+  padding: 64px 40px 48px;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .hero-label {
@@ -70,14 +70,19 @@ body {
   display: flex;
   gap: 2px;
   padding: 12px 40px;
-  border-bottom: 1px solid var(--border);
+  max-width: 1100px;
+  margin: 0 auto;
   overflow-x: auto;
+}
+
+.nav-wrapper {
   position: sticky;
   top: 0;
+  z-index: 100;
   background: rgba(250, 250, 248, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  z-index: 100;
+  border-bottom: 1px solid var(--border);
 }
 
 .nav button {
@@ -107,7 +112,7 @@ body {
 
 /* Sections */
 .sec {
-  padding: 64px 40px;
+  padding: 80px 40px;
   border-bottom: 1px solid var(--border);
   max-width: 1100px;
   margin: 0 auto;
@@ -119,24 +124,24 @@ body {
   letter-spacing: 3px;
   text-transform: uppercase;
   color: var(--accent);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .sec-title {
   font-family: var(--display);
-  font-size: 28px;
+  font-size: 30px;
   font-weight: 700;
   color: var(--text-1);
-  letter-spacing: -0.3px;
+  letter-spacing: -0.4px;
 }
 
 .sec-desc {
-  margin-top: 8px;
-  font-size: 14px;
+  margin-top: 12px;
+  font-size: 15px;
   color: var(--text-3);
   max-width: 520px;
-  line-height: 1.65;
-  margin-bottom: 48px;
+  line-height: 1.7;
+  margin-bottom: 56px;
 }
 
 /* Layout Grid */
@@ -152,7 +157,7 @@ body {
 
 .lc {
   background: var(--card);
-  padding: 26px;
+  padding: 32px;
 }
 
 .lc:hover {
@@ -164,23 +169,23 @@ body {
   font-size: 16px;
   font-weight: 600;
   color: var(--text-1);
-  margin: 14px 0 5px;
+  margin: 18px 0 8px;
 }
 
 .lc-desc {
   font-size: 13px;
   color: var(--text-3);
-  line-height: 1.55;
-  margin-bottom: 10px;
+  line-height: 1.6;
+  margin-bottom: 14px;
 }
 
 .lc-when {
   font-family: var(--mono);
   font-size: 11px;
   color: var(--text-2);
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   line-height: 1.5;
-  padding: 7px 11px;
+  padding: 9px 12px;
   background: #f6f5f2;
   border-radius: 5px;
   border-left: 3px solid var(--border);
@@ -237,7 +242,7 @@ body {
 }
 
 .area-body {
-  padding: 24px 28px 24px 0;
+  padding: 28px 32px 28px 0;
 }
 
 .area-title {
@@ -245,14 +250,14 @@ body {
   font-size: 17px;
   font-weight: 600;
   color: var(--text-1);
-  margin-bottom: 6px;
+  margin-bottom: 10px;
 }
 
 .area-desc {
-  font-size: 13px;
+  font-size: 13.5px;
   color: var(--text-3);
-  line-height: 1.6;
-  margin-bottom: 12px;
+  line-height: 1.65;
+  margin-bottom: 16px;
 }
 
 .area-insight {
@@ -273,14 +278,14 @@ body {
 .pg {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
-  gap: 12px;
+  gap: 16px;
 }
 
 .pc {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 24px;
+  padding: 28px;
 }
 
 .pc:hover {
@@ -288,35 +293,36 @@ body {
 }
 
 .pc-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
   background: #f3f2ef;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 16px;
+  font-size: 18px;
+  margin-bottom: 16px;
 }
 
 .pc-title {
   font-family: var(--display);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 600;
   color: var(--text-1);
-  margin-bottom: 5px;
+  margin-bottom: 8px;
 }
 
 .pc-desc {
-  font-size: 13px;
+  font-size: 13.5px;
   color: var(--text-3);
-  line-height: 1.55;
-  margin-bottom: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
 }
 
 .pl {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 8px;
 }
 
 .pi {
@@ -346,7 +352,7 @@ body {
 .prg {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 12px;
+  gap: 20px;
 }
 
 .prc {
@@ -364,7 +370,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 20px 24px;
+  padding: 32px 24px;
 }
 
 .prc-vis svg {
@@ -374,7 +380,7 @@ body {
 }
 
 .prc-content {
-  padding: 22px 24px;
+  padding: 28px 28px;
 }
 
 .prc-num {
@@ -388,20 +394,20 @@ body {
 
 .prc-title {
   font-family: var(--display);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--text-1);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .prc-body {
-  font-size: 12.5px;
+  font-size: 13px;
   color: var(--text-3);
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 .prc-do {
-  margin-top: 10px;
+  margin-top: 14px;
   font-family: var(--mono);
   font-size: 10.5px;
   color: #2d6a4f;
@@ -413,7 +419,7 @@ body {
 }
 
 .prc-dont {
-  margin-top: 5px;
+  margin-top: 8px;
   font-family: var(--mono);
   font-size: 10.5px;
   color: #9b2c2c;
@@ -428,7 +434,7 @@ body {
 .apg {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 12px;
+  gap: 20px;
 }
 
 .ap {
@@ -445,7 +451,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 20px 24px;
+  padding: 32px 24px;
 }
 
 .ap-vis svg {
@@ -461,9 +467,9 @@ body {
 
 .ap-bad,
 .ap-fix {
-  padding: 20px 22px;
-  font-size: 13px;
-  line-height: 1.6;
+  padding: 24px 28px;
+  font-size: 13.5px;
+  line-height: 1.65;
 }
 
 .ap-bad {
@@ -475,7 +481,7 @@ body {
   font-size: 9px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .ap-bad .ap-label {
@@ -493,10 +499,10 @@ body {
 
 .ap-ttl {
   font-family: var(--display);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--text-1);
-  margin-bottom: 4px;
+  margin-bottom: 8px;
 }
 
 /* Decision Table */
@@ -512,18 +518,18 @@ body {
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--text-3);
-  padding: 11px 16px;
+  padding: 14px 20px;
   text-align: left;
   border-bottom: 2px solid var(--border);
   background: #f9f8f6;
 }
 
 .dt td {
-  padding: 13px 16px;
+  padding: 16px 20px;
   color: var(--text-3);
   border-bottom: 1px solid var(--border-light);
   vertical-align: top;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .dt tr:hover td {
@@ -540,11 +546,11 @@ body {
 .tg {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 16px;
 }
 
 .tc {
-  padding: 22px;
+  padding: 28px;
   border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--card);
@@ -552,20 +558,20 @@ body {
 
 .tc-title {
   font-family: var(--display);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--text-1);
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
 .ti {
-  font-size: 13px;
+  font-size: 13.5px;
   color: var(--text-3);
-  padding: 6px 0;
+  padding: 9px 0;
   border-bottom: 1px solid var(--border-light);
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 10px;
 }
 
 .ti:last-child {
@@ -598,11 +604,11 @@ body {
 /* Responsive */
 @media (max-width: 700px) {
   .hero {
-    padding: 48px 20px 40px;
+    padding: 40px 20px 32px;
   }
 
   .nav {
-    padding: 10px 16px;
+    padding: 10px 20px;
   }
 
   .sec {
